@@ -1,0 +1,14 @@
+{
+"name": "example/lead-management-ci4",
+"description": "Lead Management Module - CodeIgniter 4",
+"require": {
+"php": ">=7.4",
+"codeigniter4/framework": "^4",
+"phpoffice/phpspreadsheet": "^1.27"
+},
+"autoload": {
+"psr-4": {
+"App\\": "app/"
+}
+}
+}
